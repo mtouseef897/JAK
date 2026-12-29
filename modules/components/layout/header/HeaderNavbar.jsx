@@ -26,7 +26,9 @@ const DropdownMenuItem = ({ item }) => {
   return (
     <li>
       <a href={item.href}>
-        {item.iconSrc ? <img src={item.iconSrc} alt="" /> : null}
+        {item.iconSrc ? (
+          <img src={item.iconSrc} alt="" width="40" height="40" loading="lazy" decoding="async" />
+        ) : null}
         {item.label}
       </a>
     </li>
@@ -71,13 +73,15 @@ const HeaderNavbar = () => {
       <div className="container-fluid">
         <div className="col-auto col-lg-2 me-lg-0 me-auto">
           {/* <HeaderLogo /> */}
-          <img
-            src="/images/JAK.jpeg"
-            alt="JAK Logo"
-            style={{
-              height:"100px"
-            }}
-          />
+          <a href="/" className="jak-header-logo" aria-label="JAK home">
+            <img
+              src="/images/jak-logo-400.webp"
+              alt="JAK Logo"
+              width="400"
+              height="300"
+              fetchPriority="high"
+            />
+          </a>
         </div>
         <div className="col-auto menu-order position-static">
           <button

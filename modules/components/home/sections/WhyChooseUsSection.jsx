@@ -1,6 +1,5 @@
 import React from "react";
 import { carouselItems } from "@/modules/components/home/homeData";
-import { serviceCarouselItems } from "@/modules/components/home/homeData";
 
 const WhyChooseUsSection = () => {
   // const carouselItems = [
@@ -8,7 +7,6 @@ const WhyChooseUsSection = () => {
   //   ...serviceCarouselItems,
   //   serviceCarouselItems[1],
   // ];
-  console.log("carousel items =>", carouselItems);
 
   return (
     <section className="bg-very-light-gray overflow-hidden">
@@ -62,7 +60,7 @@ const WhyChooseUsSection = () => {
                       <div className="interactive-banner-style-08">
                         <figure className="m-0 hover-box overflow-hidden position-relative border-radius-6px">
                           <a href="/services">
-                            <img src={item.image} alt="" />
+                            <img src={item.image} alt={item.title} width="600" height="690" loading="lazy" decoding="async" />
                           </a>
                           <figcaption
                             className={`d-flex flex-column align-items-start justify-content-center position-absolute left-0px top-0px w-100 h-100 z-index-1 ${item.contentPaddingClassName}`}

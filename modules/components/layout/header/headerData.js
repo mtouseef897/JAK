@@ -20,17 +20,17 @@ export const logoImages = [
   {
     className: "default-logo",
     src: "/images/jak-logo.jpg",
-    retinaSrc: "images/jak-logo@2x.jpg",
+    retinaSrc: "/images/jak-logo@2x.jpg",
   },
   {
     className: "alt-logo",
     src: "/images/jak-logo.jpg",
-    retinaSrc: "images/jak-logo@2x.jpg",
+    retinaSrc: "/images/jak-logo@2x.jpg",
   },
   {
     className: "mobile-logo",
     src: "/images/jak-logo.jpg",
-    retinaSrc: "images/jak-logo-mobile@2x.jpg",
+    retinaSrc: "/images/jak-logo-mobile@2x.jpg",
   },
 ];
 
@@ -49,42 +49,42 @@ export const navigationItems = [
     children: [
       {
         href: "/services/tax-filing",
-        iconSrc: "images/demo-accounting-company-icon02.svg",
+        iconSrc: "/images/demo-accounting-company-icon02.svg",
         label: "Tax Filing",
       },
       {
         href: "/services/bookkeeping",
-        iconSrc: "images/demo-accounting-company-icon03.svg",
+        iconSrc: "/images/demo-accounting-company-icon03.svg",
         label: "Bookkeeping",
       },
       {
         href: "/services/financial-planning",
-        iconSrc: "images/demo-accounting-company-icon-04.svg",
+        iconSrc: "/images/demo-accounting-company-icon-04.svg",
         label: "Financial Planning",
       },
       {
         href: "/services/audit",
-        iconSrc: "images/demo-accounting-company-icon-05.svg",
+        iconSrc: "/images/demo-accounting-company-icon-05.svg",
         label: "Audit",
       },
       {
         href: "/services/payroll",
-        iconSrc: "images/demo-accounting-company-icon-06.svg",
+        iconSrc: "/images/demo-accounting-company-icon-06.svg",
         label: "Payroll",
       },
       {
         href: "/services/incorporation",
-        iconSrc: "images/demo-accounting-company-icon02.svg",
+        iconSrc: "/images/demo-accounting-company-icon02.svg",
         label: "Incorporation",
       },
       {
         href: "/services/investment",
-        iconSrc: "images/demo-accounting-company-icon03.svg",
+        iconSrc: "/images/demo-accounting-company-icon03.svg",
         label: "Investment",
       },
       {
         href: "/services/budgeting",
-        iconSrc: "images/demo-accounting-company-icon-04.svg",
+        iconSrc: "/images/demo-accounting-company-icon-04.svg",
         label: "Budgeting",
       },
     ],

@@ -87,42 +87,56 @@ const ProcessSection = () => {
             </div>
           </div>
           <div
-            className="col-lg-7 offset-xxl-1 position-relative md-mb-30px sm-mb-15"
+            className="col-lg-7 offset-xxl-1 position-relative md-mb-30px sm-mb-15 jak-process-art"
             data-anime='{ "translateX": [0, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'
           >
             <img
-              src="/images/demo-corporate-10.png"
+              src="/images/demo-corporate-10.webp"
+              width="675"
+              height="560"
+              loading="lazy"
+              decoding="async"
               className="position-relative z-index-9 top-40px"
               alt=""
             />
             <img
-              src="images/demo-corporate-03.png"
+              src="/images/demo-corporate-03.png"
+              loading="lazy"
+              decoding="async"
               className="absolute-middle-center xs-w-95"
               alt=""
             />
             <img
-              src="images/demo-corporate-05.png"
+              src="/images/demo-corporate-05.png"
+              loading="lazy"
+              decoding="async"
               className="position-absolute top-50px left-0px xs-left-15px"
               data-bottom-top="transform: translateY(-50px)"
               data-top-bottom="transform: translateY(50px)"
               alt=""
             />
             <img
-              src="images/demo-corporate-06.webp"
+              src="/images/demo-corporate-06.webp"
+              loading="lazy"
+              decoding="async"
               className="position-absolute top-150px left-30"
               data-bottom-top="transform: translateY(30px)"
               data-top-bottom="transform: translateY(-30px)"
               alt=""
             />
             <img
-              src="images/demo-corporate-06.webp"
+              src="/images/demo-corporate-06.webp"
+              loading="lazy"
+              decoding="async"
               className="position-absolute top-50px right-30"
               data-bottom-top="transform: translateY(-50px)"
               data-top-bottom="transform: translateY(50px)"
               alt=""
             />
             <img
-              src="images/demo-corporate-08.webp"
+              src="/images/demo-corporate-08.webp"
+              loading="lazy"
+              decoding="async"
               className="position-absolute top-100px right-0px xs-right-15px"
               data-bottom-top="transform: translateY(30px)"
               data-top-bottom="transform: translateY(-30px)"

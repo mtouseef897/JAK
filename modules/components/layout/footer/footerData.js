@@ -21,8 +21,8 @@ export const footerTopContent = {
 
 export const footerBrand = {
   href: "/",
-  logoSrc: "/images/JAK.jpeg",
-  retinaLogoSrc: "/images/JAK.jpeg",
+  logoSrc: "/images/jak-logo-400.webp",
+  retinaLogoSrc: "/images/jak-logo-400.webp",
   description: "The Confidence of Being Clear",
   socialLinks: [
     {

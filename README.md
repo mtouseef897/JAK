@@ -34,3 +34,15 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+## Theme scripts and assets
+
+The site loads the Crafto theme scripts from `public/js` in this order: `jquery.min.js`, `vendors.bundle.min.js`, `main.min.js` (see `modules/scripts/CustomScripts.js`). Each `.min.js` file is a terser build of the source file next to it. After editing `main.js` (or `jquery.js` / `vendors.min.js`), rebuild the minified file:
+
+```bash
+npx terser@5 public/js/main.js -c -m --comments '/^!/' -o public/js/main.min.js
+```
+
+- Site-specific responsive fixes live in `styles/css/jak-responsive.css`, which loads after the theme CSS.
+- `public/fonts/icomoon-lite.woff2` holds only the `line-icon-*` glyphs the site uses. A new `line-icon-*` class still works, because it falls back to the full `icomoon` font, but you can add its code point to the subset to keep pages light.
+- Reference images with absolute paths (`/images/...`), and prefer the `.webp` versions.

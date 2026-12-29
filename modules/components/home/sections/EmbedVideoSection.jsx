@@ -10,9 +10,9 @@ const EmbedVideoSection = () => {
         >
           <div className="col-12">
             <div
-              className="border-radius-6px h-450px md-h-350px sm-h-400px d-flex flex-wrap align-items-center justify-content-center overflow-hidden cover-background box-shadow-quadruple-large pt-15"
+              className="jak-video-box border-radius-6px h-450px md-h-350px sm-h-400px d-flex flex-wrap align-items-center justify-content-center overflow-hidden cover-background box-shadow-quadruple-large pt-15"
               style={{
-                backgroundImage: 'url("/images/demo-corporate-video-img.jpg")',
+                backgroundImage: 'url("/images/demo-corporate-video-img.webp")',
               }}
             >
               <div className="opacity-full-dark bg-gradient-regal-blue-transparent" />

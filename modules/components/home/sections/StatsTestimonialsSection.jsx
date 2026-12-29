@@ -72,7 +72,7 @@ const StatsTestimonialsSection = () => {
                         />
                         <span className="d-block ps-40px md-ps-0 md-mx-auto position-relative">
                           <img
-                            src="images/demo-accounting-home-quote-img.png"
+                            src="/images/demo-accounting-home-quote-img.png"
                             className="position-absolute left-minus-25px top-minus-15px lg-top-minus-5px md-top-minus-50px w-40px md-left-0px md-right-0px md-mx-auto"
                             alt=""
                           />

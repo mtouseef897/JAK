@@ -1,0 +1,269 @@
+/* ===================================
+    JAK - site-specific responsive and performance overrides
+    Loaded last, after the Crafto theme styles.
+====================================== */
+
+/* Never let a stray decoration widen the page on phones */
+html,
+body {
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Header ---------- */
+.jak-header-logo {
+  display: inline-block;
+  line-height: 0;
+}
+
+.jak-header-logo img {
+  height: 100px;
+  width: auto;
+  max-width: none;
+}
+
+.jak-footer-logo {
+  height: 90px;
+  width: auto;
+}
+
+/* ---------- Page title banners (inner pages) ---------- */
+.jak-page-title {
+  background-image: linear-gradient(
+      90deg,
+      rgba(13, 18, 41, 0.82) 0%,
+      rgba(13, 18, 41, 0.55) 55%,
+      rgba(13, 18, 41, 0.25) 100%
+    ),
+    url("/images/demo-accounting-bg.webp");
+  background-position: center center;
+}
+
+/* ---------- Home hero ---------- */
+.jak-hero {
+  background-image: url("/images/demo-accounting-bg.webp");
+}
+
+.jak-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+}
+
+/* ---------- Large screens and below ---------- */
+@media (max-width: 1199px) {
+  /* The theme only starts these animations above 1199px; show the content
+     straight away instead of waiting for the scripts to reveal it. */
+  [data-anime],
+  [data-fancy-text] {
+    opacity: 1 !important;
+  }
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width: 991px) {
+  .jak-header-logo img {
+    height: 72px;
+  }
+
+  .jak-hero-title {
+    font-size: 52px;
+    line-height: 58px;
+  }
+
+  /* Sticky service sidebars only make sense side by side */
+  [style*="position: sticky"],
+  [style*="position:sticky"] {
+    position: static !important;
+    margin-top: 40px;
+  }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 767px) {
+  .jak-header-logo img {
+    height: 58px;
+  }
+
+  .jak-hero {
+    background-image: url("/images/demo-accounting-bg-mobile.webp");
+    background-position: 65% center;
+  }
+
+  .jak-hero.full-screen {
+    min-height: 560px;
+    height: auto !important;
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+  }
+
+  .jak-hero-title {
+    font-size: 36px;
+    line-height: 42px;
+    letter-spacing: -1px !important;
+  }
+
+  .jak-hero .fs-20 {
+    font-size: 17px;
+    line-height: 27px;
+  }
+
+  .jak-hero-actions {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .jak-hero-actions .feature-box-icon {
+    width: 50px !important;
+    height: 50px !important;
+  }
+
+  .jak-hero-actions .fs-19 {
+    font-size: 17px;
+  }
+
+  /* Home stats: 2 x 2 grid instead of one long column */
+  .jak-stats > .col {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding-top: 24px !important;
+    padding-bottom: 24px !important;
+    border-right: 0 !important;
+  }
+
+  .jak-stats h2 {
+    font-size: 40px;
+    line-height: 44px;
+  }
+
+  /* Home services tabs: put the tab bar above the content and let it scroll */
+  #services {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #services > .tab-style-08 {
+    order: -1;
+    margin-bottom: 30px;
+  }
+
+  #services > .tab-style-08 .nav-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    font-size: 15px;
+  }
+
+  #services > .tab-style-08 .nav-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  #services > .tab-style-08 .nav-item {
+    flex: 0 0 auto;
+    width: auto;
+  }
+
+  #services > .tab-style-08 .nav-link {
+    white-space: nowrap;
+    padding: 14px 16px;
+    border-bottom: 0;
+  }
+
+  #services .w-250px {
+    width: auto !important;
+    left: 15px !important;
+    right: 15px;
+    bottom: 15px !important;
+  }
+
+  /* Home YouTube banner: grow with its content instead of clipping it */
+  .jak-video-box {
+    height: auto !important;
+    padding-top: 40px !important;
+  }
+
+  .jak-video-box h3 {
+    font-size: 28px;
+    line-height: 34px;
+    margin-bottom: 15px;
+  }
+
+  .jak-video-box p {
+    font-size: 15px;
+    line-height: 25px;
+  }
+
+  /* Footer: two-column link lists keep the footer short */
+  .site-footer__link-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+
+  /* Decorative floating images in the process section */
+  .jak-process-art {
+    overflow: hidden;
+    padding-bottom: 40px;
+  }
+
+  /* Page titles: keep the heading readable on small screens */
+  .page-title-extra-small h2 {
+    font-size: 2rem;
+    line-height: 2.4rem;
+  }
+
+  /* Oversized inline numbers (stats, counters) */
+  [style*="font-size: 48px"] {
+    font-size: 36px !important;
+  }
+
+  [style*="font-size: 40px"] {
+    font-size: 32px !important;
+  }
+
+  /* Heavy card paddings from the desktop layout */
+  .p-40px {
+    padding: 28px !important;
+  }
+
+  /* ...but keep room for the "Most popular" badge on pricing cards */
+  .p-40px[style*="padding-top: 60px"] {
+    padding-top: 56px !important;
+  }
+
+  /* Comfortable tap targets for the mobile menu */
+  .navbar-nav .dropdown-menu a {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  /* Keep the WhatsApp button clear of the scroll-to-top control */
+  a[aria-label="Chat with us on WhatsApp"] {
+    right: 14px !important;
+    bottom: 14px !important;
+  }
+}
+
+/* ---------- Small phones ---------- */
+@media (max-width: 400px) {
+  .jak-hero-title {
+    font-size: 32px;
+    line-height: 38px;
+  }
+}
+
+/* Respect users who ask for less motion */
+@media (prefers-reduced-motion: reduce) {
+  [data-anime],
+  [data-fancy-text] {
+    opacity: 1 !important;
+  }
+
+  * {
+    scroll-behavior: auto !important;
+  }
+}

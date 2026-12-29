@@ -5,7 +5,7 @@ const ExperienceCountSection = () => {
     <section className="p-0 border-bottom border-color-extra-medium-gray">
       <div className="container">
         <div
-          className="row row-cols-1 row-cols-md-4 row-cols-sm-2 justify-content-center"
+          className="row row-cols-1 row-cols-md-4 row-cols-sm-2 justify-content-center jak-stats"
           data-anime='{ "el": "childs", "translateX": [50, 0], "opacity": [0,1], "duration": 800, "delay": 0, "staggervalue": 500, "easing": "easeOutQuad" }'
         >
           {/* start content box item */}

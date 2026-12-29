@@ -84,11 +84,7 @@ export default function TestimonialsPage() {
     <>
       {/* start page title */}
       <section
-        className="top-space-margin page-title-big-typography cover-background magic-cursor round-cursor"
-        style={{
-          backgroundImage:
-            "url(https://craftohtml.themezaa.com/images/demo-accounting-contact-title-bg.jpg)",
-        }}
+        className="top-space-margin page-title-big-typography cover-background jak-page-title magic-cursor round-cursor"
       >
         <div className="container">
           <div className="row extra-very-small-screen align-items-center">
@@ -224,7 +220,7 @@ export default function TestimonialsPage() {
             </div>
           </div>
 
-          <div className="row row-cols-1 row-cols-md-2 row-cols-lg-4 text-center">
+          <div className="row row-cols-2 row-cols-lg-4 text-center">
             <div className="col mb-40px">
               <div>
                 <h3 className="alt-font text-dark-gray fw-700 mb-10px" style={{ fontSize: "40px" }}>

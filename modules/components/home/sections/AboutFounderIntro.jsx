@@ -22,29 +22,20 @@ const AboutFounderIntro = () => {
           className="row align-items-center"
           data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'
         >
-          <div className="col-lg-6 position-relative md-mb-14 sm-mb-17 xs-mb-23">
+          <div className="col-lg-6 position-relative md-mb-40px">
             <div
               // className="w-70 md-w-75 xs-w-90"
               data-animation-delay={50}
               data-shadow-animation="true"
             >
               <img
-                src="images/jak-profile.jpeg"
-                alt=""
+                src="/images/jak-profile.webp"
+                alt="Jamal Ahmad Khan"
+                width="720"
+                height="903"
+                loading="lazy"
+                decoding="async"
                 className="border-radius-8px w-100"
-              />
-            </div>
-            <div
-              className="w-55 overflow-hidden position-absolute right-15px xs-w-60 bottom-minus-20px"
-              data-shadow-animation="true"
-              data-animation-delay={250}
-              data-bottom-top="transform: translateY(50px)"
-              data-top-bottom="transform: translateY(-50px)"
-            >
-              <img
-                src="https://via.placeholder.com/358x408"
-                alt=""
-                className="border-radius-8px w-100 box-shadow-quadruple-large"
               />
             </div>
           </div>
@@ -57,7 +48,7 @@ const AboutFounderIntro = () => {
             </p>
             <p className="mb-40px xs-mb-30px w-90 lg-w-95 md-w-100">
               I founded JAK with one mission: to bring clarity to your finances.
-              With over a decade of hands-on experience acrossPakistan, US, UK, UAE
+              With over a decade of hands-on experience across Pakistan, US, UK, UAE
               and KSA accounting frameworks, I help individuals and businesses
               make confident, well-informed financial decisions —all delivered
               100% remotely with the precision and care you deserve.

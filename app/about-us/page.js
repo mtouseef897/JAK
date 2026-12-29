@@ -36,11 +36,7 @@ export default function AboutPage() {
     <>
       {/* start page title */}
       <section
-        className="top-space-margin page-title-big-typography cover-background magic-cursor round-cursor"
-        style={{
-          backgroundImage:
-            "url(https://craftohtml.themezaa.com/images/demo-accounting-company-title-bg.jpg)",
-        }}
+        className="top-space-margin page-title-big-typography cover-background jak-page-title magic-cursor round-cursor"
       >
         <div className="container">
           <div className="row extra-very-small-screen align-items-center">
@@ -71,7 +67,7 @@ export default function AboutPage() {
             >
               <div className="position-relative">
                 <img
-                  src="/images/jak-profile.jpeg"
+                  src="/images/jak-profile.webp"
                   alt="About JAK Associates"
                   className="w-100 border-radius-6px"
                 />
@@ -260,7 +256,7 @@ export default function AboutPage() {
         }}
       >
         <div className="container">
-          <div className="row row-cols-1 row-cols-md-2 row-cols-lg-4 text-center">
+          <div className="row row-cols-2 row-cols-lg-4 text-center">
             <div className="col mb-40px mb-lg-0">
               <div
                 className="text-white"

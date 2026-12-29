@@ -7,20 +7,30 @@ import ScrollProgress from "@/modules/components/layout/ScrollProgress";
 import CustomScripts from "@/modules/scripts/CustomScripts";
 
 // If loading a variable font, you don't need to specify the font weight
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-inter",
+});
 
 export const metadata = {
   title: "JAK",
   description: "The Power of Being Clear",
 };
 
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#1B3A6B",
+};
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={inter.variable}>
       <body
         data-mobile-nav-style="full-screen-menu"
         data-mobile-nav-bg-color=""
-        className={`${inter.className} antialiased`}
+        className={`${inter.className} ${inter.variable} antialiased`}
       >
         <Header />
         {children}

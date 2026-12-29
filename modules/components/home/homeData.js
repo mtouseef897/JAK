@@ -27,34 +27,34 @@ export const serviceCarouselItems = [
 
 export const growthCards = [
   {
-    logo: "images/logo-monday-dark-green.svg",
+    logo: "/images/logo-monday-dark-green.svg",
     label: "Project management",
     growth: "275% Growth",
   },
   {
-    logo: "images/logo-dropbox-dark-green.svg",
+    logo: "/images/logo-dropbox-dark-green.svg",
     label: "Secure storage",
     growth: "235% Growth",
   },
   {
-    logo: "images/logo-slack-dark-green.svg",
+    logo: "/images/logo-slack-dark-green.svg",
     label: "Team management",
     growth: "195% Growth",
   },
 ];
 
 export const trustedClientLogos = [
-  "images/logo-netflix-oxford-blue.svg",
-  "images/logo-invision-oxford-blue.svg",
-  "images/logo-yahoo-oxford-blue.svg",
-  "images/logo-walmart-oxford-blue.svg",
-  "images/logo-monday-oxford-blue.svg",
-  "images/logo-logitech-oxford-blue.svg",
-  "images/logo-netflix-oxford-blue.svg",
-  "images/logo-invision-oxford-blue.svg",
-  "images/logo-yahoo-oxford-blue.svg",
-  "images/logo-walmart-oxford-blue.svg",
-  "images/logo-monday-oxford-blue.svg",
+  "/images/logo-netflix-oxford-blue.svg",
+  "/images/logo-invision-oxford-blue.svg",
+  "/images/logo-yahoo-oxford-blue.svg",
+  "/images/logo-walmart-oxford-blue.svg",
+  "/images/logo-monday-oxford-blue.svg",
+  "/images/logo-logitech-oxford-blue.svg",
+  "/images/logo-netflix-oxford-blue.svg",
+  "/images/logo-invision-oxford-blue.svg",
+  "/images/logo-yahoo-oxford-blue.svg",
+  "/images/logo-walmart-oxford-blue.svg",
+  "/images/logo-monday-oxford-blue.svg",
 ];
 
 export const serviceTabs = [
@@ -129,17 +129,17 @@ export const blogItems = [
   {
     title: "Top Tax Saving Strategies for Pakistani SMEs in 2026",
     description: "Lorem ipsum simply dummy printing setting industry...",
-    thumbnail: "/images/blog-01.jpg",
+    thumbnail: "/images/blog-01.webp",
   },
   {
     title: "US Tax Filing for Non-Residents: What You Must Know",
     description: "Lorem ipsum simply dummy printing setting industry...",
-    thumbnail: "/images/blog-02.jpg",
+    thumbnail: "/images/blog-02.webp",
   },
   {
     title: "Why Every Business Needs a Certified Bookkeeper",
     description: "Lorem ipsum simply dummy printing setting industry...",
-    thumbnail: "/images/blog-03.jpg",
+    thumbnail: "/images/blog-03.webp",
   },
 ];
 
@@ -147,42 +147,42 @@ export const carouselItems = [
   {
     title: "Certified & Qualified",
     text: "CA and Certified Intuit Bookkeeper — your finances in expert hands",
-    image: "/images/demo-accounting-img-01.jpg",
+    image: "/images/demo-accounting-img-01.webp",
     iconClassName: "line-icon-Management icon-extra-large text-white mb-20px",
     contentPaddingClassName: "p-12 xl-p-10",
   },
   {
     title: "Multi-Jurisdiction Expertise",
     text: "Deep knowledge of Pakistan, US, UK & UAE tax and accounting laws",
-    image: "/images/demo-accounting-img-02.jpg",
+    image: "/images/demo-accounting-img-02.webp",
     iconClassName: "line-icon-Globe icon-extra-large text-white mb-20px",
     contentPaddingClassName: "p-12 xl-p-10",
   },
   {
     title: "100% Remote & Flexible",
     text: "Work with us from anywhere — seamless communication, on-time delivery",
-    image: "/images/demo-accounting-img-03.jpg",
+    image: "/images/demo-accounting-img-03.webp",
     iconClassName: "line-icon-Computer icon-extra-large text-white mb-20px",
     contentPaddingClassName: "p-12 xl-p-10",
   },
   {
     title: "Transparent & Trustworthy",
     text: "Clear pricing, no hidden fees, no jargon — just honest financial advice",
-    image: "/images/demo-accounting-img-04.jpg",
+    image: "/images/demo-accounting-img-04.webp",
     iconClassName: "line-icon-Handshake icon-extra-large text-white mb-20px",
     contentPaddingClassName: "p-12 xl-p-10",
   },
   {
     title: "100% Remote & Flexible",
     text: "Work with us from anywhere — seamless communication, on-time delivery",
-    image: "/images/demo-accounting-img-01.jpg",
+    image: "/images/demo-accounting-img-01.webp",
     iconClassName: "line-icon-Computer icon-extra-large text-white mb-20px",
     contentPaddingClassName: "p-12 xl-p-10",
   },
   {
     title: "Transparent & Trustworthy",
     text: "Clear pricing, no hidden fees, no jargon — just honest financial advice",
-    image: "/images/demo-accounting-img-02.jpg",
+    image: "/images/demo-accounting-img-02.webp",
     iconClassName: "line-icon-Handshake icon-extra-large text-white mb-20px",
     contentPaddingClassName: "p-12 xl-p-10",
   },

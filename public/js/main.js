@@ -2155,10 +2155,24 @@
     }
 
     /* ===================================
+     Run a callback on window load, or right away if the page has already
+     loaded (the scripts are injected after hydration, which can be later
+     than the load event).
+     ====================================== */
+
+    function onWindowLoad(callback) {
+        if (document.readyState === 'complete') {
+            setTimeout(callback, 0);
+        } else {
+            $(window).on('load', callback);
+        }
+    }
+
+    /* ===================================
      Window on load
      ====================================== */
 
-    $(window).on('load', function () {
+    onWindowLoad(function () {
 
         // Bootstrap tooltip
         var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
@@ -2201,7 +2215,7 @@
      Page loader
      ====================================== */
 
-    $(window).on("load", function () {
+    onWindowLoad(function () {
         $('.page-loader').show();
         setTimeout(function () {
             $('.page-loader').hide();
