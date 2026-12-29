@@ -57,7 +57,7 @@ export default function TaxFilingPage() {
                 <p className="text-dark-gray lh-26 mb-25px">
                   Tax compliance is not just about meeting deadlines — it's
                   about strategic planning to minimize your tax liability while
-                  staying fully compliant. JAK Associates provides comprehensive
+                  staying fully compliant. JAK provides comprehensive
                   tax filing services for individuals and businesses across
                   Pakistan, the United States, the United Kingdom, and the UAE.
                 </p>

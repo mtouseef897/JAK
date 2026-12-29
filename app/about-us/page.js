@@ -13,7 +13,7 @@ export default function AboutPage() {
     {
       question: "Are your services fully remote?",
       answer:
-        "Yes. JAK Associates operates 100% remotely. We use secure digital tools to exchange documents, communicate, and deliver all services — no physical office visit is required.",
+        "Yes. JAK operates 100% remotely. We use secure digital tools to exchange documents, communicate, and deliver all services — no physical office visit is required.",
     },
     {
       question: "What qualifications does Jamal Ahmad Khan hold?",
@@ -46,7 +46,7 @@ export default function AboutPage() {
             >
               <h1 className="mb-20px xs-mb-20px text-white text-shadow-medium">
                 <span className="w-30px h-2px bg-yellow d-inline-block align-middle position-relative top-minus-2px me-10px" />
-                About JAK Associates
+                About JAK
               </h1>
               <h2 className="text-white text-shadow-medium fw-500 ls-minus-2px mb-0">
                 The Power of Being Clear
@@ -68,7 +68,7 @@ export default function AboutPage() {
               <div className="position-relative">
                 <img
                   src="/images/jak-profile.webp"
-                  alt="About JAK Associates"
+                  alt="About JAK"
                   className="w-100 border-radius-6px"
                 />
               </div>
@@ -84,7 +84,7 @@ export default function AboutPage() {
                 Built on Expertise. Driven by Clarity.
               </h3>
               <p className="mb-25px text-dark-gray lh-26 w-90">
-                JAK Associates was founded by Jamal Ahmad Khan — a Chartered
+                JAK was founded by Jamal Ahmad Khan — a Chartered
                 Accountant with over 10 years of experience across Pakistan, the
                 United States, the United Kingdom, and the UAE. What began as a
                 passion for financial precision has grown into a trusted
@@ -190,7 +190,7 @@ export default function AboutPage() {
                 Why Choose Us
               </span>
               <h3 className="alt-font text-dark-gray fw-700 ls-minus-2px">
-                What Sets JAK Associates Apart
+                What Sets JAK Apart
               </h3>
             </div>
           </div>
@@ -378,9 +378,8 @@ export default function AboutPage() {
                 Ready to Work With Us?
               </h3>
               <p className="text-white mb-35px fw-500 lh-26">
-                Let's clear up your financial picture. Get in touch with JAK
-                Associates today and experience transparent, expert guidance
-                tailored to your needs.
+                Let's clear up your financial picture. Get in touch with JAK today and experience
+                transparent, expert guidance tailored to your needs.
               </p>
               <a
                 href="/contact"

@@ -56,7 +56,7 @@ export default function ServicePage() {
                 </p>
 
                 <p className="text-dark-gray lh-26 mb-25px">
-                  At JAK Associates, we bring expertise, attention to detail,
+                  At JAK, we bring expertise, attention to detail,
                   and a client-first approach to every engagement. Our team is
                   committed to delivering solutions that go beyond compliance to
                   drive real business value.

@@ -10,7 +10,7 @@ export default function TaxComplianceHubPage() {
       heading: "Pakistan Taxation - Complete Compliance Solutions",
       subheading: "From FBR filing to corporate tax — we handle it all",
       description:
-        "JAK Associates provides comprehensive Pakistan taxation services for individuals, SMEs, and corporations. We are fully versed in FBR (Federal Board of Revenue) regulations, provincial tax requirements, and annual return filing processes.",
+        "JAK provides comprehensive Pakistan taxation services for individuals, SMEs, and corporations. We are fully versed in FBR (Federal Board of Revenue) regulations, provincial tax requirements, and annual return filing processes.",
       note: "Jamal's expertise includes deep knowledge of the Income Tax Ordinance 2001 and Sales Tax Act 1990.",
       services: [
         "FBR NTN/GST Registration",
@@ -67,7 +67,7 @@ export default function TaxComplianceHubPage() {
       heading: "UAE Taxation - VAT, Corporate Tax & Free Zone Compliance",
       subheading: "Stay compliant in the UAE's evolving tax environment",
       description:
-        "The UAE introduced Corporate Tax in 2023 and has a well-established VAT framework. JAK Associates helps businesses operating in the UAE navigate these obligations efficiently — whether you are on the mainland or in a Free Zone.",
+        "The UAE introduced Corporate Tax in 2023 and has a well-established VAT framework. JAK helps businesses operating in the UAE navigate these obligations efficiently — whether you are on the mainland or in a Free Zone.",
       note: "Jamal's expertise includes UAE Corporate Tax (9% CT regime), FTA VAT compliance, and Free Zone regulations.",
       services: [
         "UAE Corporate Tax registration and filing (9% CT regime)",

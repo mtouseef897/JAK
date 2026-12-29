@@ -5,7 +5,7 @@ export default function TestimonialsPage() {
     {
       id: 1,
       quote:
-        "JAK Associates handled my UK Self Assessment flawlessly. Jamal explained everything clearly — no jargon, just results.",
+        "JAK handled my UK Self Assessment flawlessly. Jamal explained everything clearly — no jargon, just results.",
       name: "Sarah Mitchell",
       role: "Self-Employed",
       country: "UK",
@@ -117,7 +117,7 @@ export default function TestimonialsPage() {
                 Trusted by Clients Worldwide
               </h3>
               <p className="text-dark-gray lh-26">
-                Don't just take our word for it. See what our clients across Pakistan, US, UK, and UAE have to say about working with JAK Associates.
+                Don't just take our word for it. See what our clients across Pakistan, US, UK, and UAE have to say about working with JAK.
               </p>
             </div>
           </div>
@@ -212,7 +212,7 @@ export default function TestimonialsPage() {
           <div className="row justify-content-center mb-6 text-center">
             <div className="col-lg-8">
               <h3 className="alt-font text-dark-gray fw-700 ls-minus-2px mb-15px">
-                Why Clients Choose JAK Associates
+                Why Clients Choose JAK
               </h3>
               <p className="text-dark-gray lh-26">
                 Our commitment to clarity, accuracy, and client success sets us apart.

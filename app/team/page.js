@@ -187,7 +187,7 @@ export default function TeamPage() {
                   Growing Our Team
                 </h5>
                 <p className="text-dark-gray lh-26 mb-0">
-                  JAK Associates is expanding! We're actively looking for
+                  JAK is expanding! We're actively looking for
                   talented professionals to join our team. If you're passionate
                   about accounting, taxation, and financial advisory, we'd love
                   to hear from you.
@@ -348,7 +348,7 @@ export default function TeamPage() {
           <div className="row justify-content-center align-items-center">
             <div className="col-lg-8 text-center">
               <h3 className="text-white fw-700 ls-minus-2px mb-25px">
-                Interested in Joining JAK Associates?
+                Interested in Joining JAK?
               </h3>
               <p className="text-white mb-35px fw-500 lh-26">
                 If you're a qualified accounting professional passionate about
