@@ -1,0 +1,34 @@
+{
+  "seo": {
+    "title": "Our Services",
+    "description": "Comprehensive accounting, tax, audit and financial advisory services for Pakistan, the US, the UK and the UAE."
+  },
+  "banner": {
+    "label": "Our Services",
+    "heading": "Comprehensive Accounting & Financial Solutions - Pakistan | US | UK | UAE"
+  },
+  "stats": [
+    { "value": "95%", "text": "of our clients renew annually — a testament to quality and trust" },
+    { "value": "4", "text": "Countries served — Pakistan, United States, United Kingdom & UAE" }
+  ],
+  "servicesSection": {
+    "badge": "Complete Solutions",
+    "heading": "Services We Offer",
+    "linkLabel": "Learn More →",
+    "services": [
+      { "title": "Tax Filing & Compliance", "description": "Accurate and timely tax filing for PK, US, UK & UAE - individuals and businesses.", "icon": "bi-file-earmark-check", "href": "/services/tax-filing" },
+      { "title": "Bookkeeping & Accounting", "description": "Organised financial records, monthly reconciliation, and management reports.", "icon": "bi-book", "href": "/services/bookkeeping" },
+      { "title": "Financial Planning & Advisory", "description": "Strategic financial planning to grow your wealth and achieve long-term goals.", "icon": "bi-graph-up", "href": "/services/financial-planning" },
+      { "title": "Audit & Assurance", "description": "Independent audit services ensuring accuracy, compliance, and stakeholder trust.", "icon": "bi-shield-check", "href": "/services/audit" },
+      { "title": "Payroll Management", "description": "Complete payroll processing — salaries, deductions, and statutory filings on time.", "icon": "bi-people", "href": "/services/payroll" },
+      { "title": "Business Incorporation", "description": "End-to-end company registration and initial compliance setup for new ventures.", "icon": "bi-building", "href": "/services/incorporation" },
+      { "title": "Investment Advisory", "description": "Expert guidance on investments aligned with your risk profile and financial goals.", "icon": "bi-hand-thumbs-up", "href": "/services/investment" },
+      { "title": "Budgeting & Forecasting", "description": "Robust budgets and financial forecasts to drive informed business decisions.", "icon": "bi-calculator", "href": "/services/budgeting" }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Transform Your Financial Management?",
+    "text": "Let's discuss which services are right for your situation. Schedule a free consultation with our experts today.",
+    "button": { "label": "Get a Free Consultation", "href": "/contact" }
+  }
+}

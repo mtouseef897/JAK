@@ -1,0 +1,162 @@
+{
+  "seo": {
+    "title": "Pricing",
+    "description": "Flexible plans for individuals, SMEs, and corporate clients. No hidden fees."
+  },
+  "banner": {
+    "label": "Transparent Pricing",
+    "heading": "Flexible plans for individuals, SMEs, and corporate clients"
+  },
+  "plansSection": {
+    "badge": "Our Plans",
+    "heading": "Choose Your Plan",
+    "text": "No hidden fees. No surprises. Just clear, transparent pricing that scales with your business.",
+    "popularBadge": "Most Popular",
+    "plans": [
+      {
+        "name": "Starter",
+        "bestFor": "Individuals & Freelancers",
+        "mostPopular": false,
+        "price": "Contact for Quote",
+        "priceNote": "Get custom quote based on your needs",
+        "features": [
+          {
+            "name": "Tax Filing",
+            "detail": "Basic personal return"
+          },
+          {
+            "name": "Jurisdictions",
+            "detail": "1 (choose one)"
+          },
+          {
+            "name": "Response Time",
+            "detail": "48 hours"
+          }
+        ],
+        "button": {
+          "label": "Get Started",
+          "href": "/contact"
+        }
+      },
+      {
+        "name": "Professional",
+        "bestFor": "SMEs & Growing Businesses",
+        "mostPopular": true,
+        "price": "Contact for Quote",
+        "priceNote": "Get custom quote based on your needs",
+        "features": [
+          {
+            "name": "Tax Filing",
+            "detail": "Full business + personal"
+          },
+          {
+            "name": "Bookkeeping",
+            "detail": "Monthly reconciliation"
+          },
+          {
+            "name": "Payroll",
+            "detail": "Up to 20 employees"
+          },
+          {
+            "name": "Audit Support",
+            "detail": "Annual audit"
+          },
+          {
+            "name": "Financial Advisory",
+            "detail": "Quarterly review"
+          },
+          {
+            "name": "Jurisdictions",
+            "detail": "Up to 2"
+          },
+          {
+            "name": "Response Time",
+            "detail": "24 hours"
+          },
+          {
+            "name": "WhatsApp Support",
+            "detail": ""
+          }
+        ],
+        "button": {
+          "label": "Get Started",
+          "href": "/contact"
+        }
+      },
+      {
+        "name": "Enterprise",
+        "bestFor": "Corporates & Large Firms",
+        "mostPopular": false,
+        "price": "Contact for Quote",
+        "priceNote": "Get custom quote based on your needs",
+        "features": [
+          {
+            "name": "Tax Filing",
+            "detail": "Multi-entity + advisory"
+          },
+          {
+            "name": "Bookkeeping",
+            "detail": "Weekly + management reports"
+          },
+          {
+            "name": "Payroll",
+            "detail": "Unlimited employees"
+          },
+          {
+            "name": "Audit Support",
+            "detail": "As required"
+          },
+          {
+            "name": "Financial Advisory",
+            "detail": "Dedicated monthly advisor"
+          },
+          {
+            "name": "Jurisdictions",
+            "detail": "All 4 (PK/US/UK/UAE)"
+          },
+          {
+            "name": "Response Time",
+            "detail": "Same day priority"
+          },
+          {
+            "name": "WhatsApp Support",
+            "detail": ""
+          }
+        ],
+        "button": {
+          "label": "Get Started",
+          "href": "/contact"
+        }
+      }
+    ]
+  },
+  "consultation": {
+    "heading": "Not Sure Which Plan Fits You?",
+    "text": "Book a free 30-minute consultation and we'll recommend the right plan for your specific situation. No obligation, no pressure.",
+    "button": {
+      "label": "Book a Free Consultation",
+      "href": "/contact"
+    }
+  },
+  "whyPricing": {
+    "heading": "Why Our Pricing?",
+    "text": "We believe in transparency and flexibility. Our pricing reflects the real value we deliver while adapting to your budget and needs.",
+    "cards": [
+      {
+        "icon": "bi-transparency",
+        "title": "100% Transparent",
+        "text": "No hidden fees, no surprise charges. What you see is what you get."
+      },
+      {
+        "icon": "bi-arrow-left-right",
+        "title": "Flexible & Scalable",
+        "text": "Start where you are and upgrade as your business grows."
+      },
+      {
+        "icon": "bi-person-check",
+        "title": "Dedicated Support",
+        "text": "Your success is our success. We're here to help you every step of the way."
+      }
+    ]
+  }
+}

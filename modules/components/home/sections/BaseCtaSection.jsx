@@ -1,5 +1,9 @@
 import React from "react";
 
+import content from "@/content/pages/home.json";
+
+const { ctaStrip } = content;
+
 const BaseCtaSection = () => {
   return (
     <section className="p-0 bg-base-color">
@@ -11,13 +15,15 @@ const BaseCtaSection = () => {
           >
             <div className="fs-19 lh-28 last-paragraph-no-margin text-white pt-15px pb-15px">
               <p>
-                Save your precious time and effort spent for finding a solution.{" "}
-                <a
-                  href="/contact"
-                  className="text-decoration-line-bottom fw-500 text-white"
-                >
-                  Contact us now
-                </a>
+                {ctaStrip.text}{" "}
+                {ctaStrip.link.label ? (
+                  <a
+                    href={ctaStrip.link.href}
+                    className="text-decoration-line-bottom fw-500 text-white"
+                  >
+                    {ctaStrip.link.label}
+                  </a>
+                ) : null}
               </p>
             </div>
           </div>

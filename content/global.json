@@ -1,0 +1,121 @@
+{
+  "seo": {
+    "siteName": "JAK",
+    "defaultTitle": "JAK",
+    "titleTemplate": "%s | JAK",
+    "description": "The Power of Being Clear"
+  },
+  "topBar": {
+    "message": "10+ Years in Accounting, Taxation & Financial Advisory",
+    "phone": {
+      "label": "+92-309-5004300",
+      "href": "tel:+92-309-5004300"
+    },
+    "email": {
+      "label": "jamalkhanca001@gmail.com",
+      "href": "mailto:jamalkhanca001@gmail.com"
+    }
+  },
+  "header": {
+    "logo": "/images/jak-logo-400.webp",
+    "logoAlt": "JAK Logo",
+    "ctaButton": {
+      "label": "Let's Talk",
+      "href": "/contact"
+    },
+    "navigation": [
+      { "label": "Home", "href": "/", "children": [] },
+      { "label": "About Us", "href": "/about-us", "children": [] },
+      {
+        "label": "Services",
+        "href": "/services",
+        "children": [
+          { "label": "Tax Filing", "href": "/services/tax-filing", "icon": "/images/demo-accounting-company-icon02.svg" },
+          { "label": "Bookkeeping", "href": "/services/bookkeeping", "icon": "/images/demo-accounting-company-icon03.svg" },
+          { "label": "Financial Planning", "href": "/services/financial-planning", "icon": "/images/demo-accounting-company-icon-04.svg" },
+          { "label": "Audit", "href": "/services/audit", "icon": "/images/demo-accounting-company-icon-05.svg" },
+          { "label": "Payroll", "href": "/services/payroll", "icon": "/images/demo-accounting-company-icon-06.svg" },
+          { "label": "Incorporation", "href": "/services/incorporation", "icon": "/images/demo-accounting-company-icon02.svg" },
+          { "label": "Investment", "href": "/services/investment", "icon": "/images/demo-accounting-company-icon03.svg" },
+          { "label": "Budgeting", "href": "/services/budgeting", "icon": "/images/demo-accounting-company-icon-04.svg" }
+        ]
+      },
+      { "label": "Tax Hub", "href": "/tax-compliance-hub", "children": [] },
+      { "label": "Team", "href": "/team", "children": [] },
+      { "label": "Pricing", "href": "/pricing", "children": [] },
+      { "label": "Testimonials", "href": "/testimonials", "children": [] },
+      { "label": "Contact", "href": "/contact", "children": [] }
+    ]
+  },
+  "whatsapp": {
+    "show": true,
+    "link": "https://wa.me/923095004300",
+    "ariaLabel": "Chat with us on WhatsApp"
+  },
+  "footer": {
+    "consultation": {
+      "heading": "Get a consultation services.",
+      "text": "We will take care of your business accounting services.",
+      "primaryButton": { "label": "Let's Talk", "href": "/contact" },
+      "secondaryButton": { "label": "+92 309 5004300", "href": "tel:+92-309-5004300" }
+    },
+    "logo": "/images/jak-logo-400.webp",
+    "tagline": "The Confidence of Being Clear",
+    "socialLinks": [
+      { "network": "facebook", "href": "https://www.facebook.com/share/18WzykTc7V/" },
+      { "network": "youtube", "href": "https://youtu.be/WGzIMrZyZ7E?si=LIQ-benVHf3FyrTh" },
+      { "network": "linkedin", "href": "https://www.linkedin.com/in/jamal-ahmad-khan-3b3b30289" },
+      { "network": "whatsapp", "href": "https://wa.me/923095004300" }
+    ],
+    "linkGroups": [
+      {
+        "title": "About",
+        "links": [
+          { "label": "Company", "href": "/" },
+          { "label": "Services", "href": "/services" },
+          { "label": "Process", "href": "/" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      },
+      {
+        "title": "Services",
+        "links": [
+          { "label": "Audit", "href": "/services/audit" },
+          { "label": "Audit Assurance", "href": "/services/audit-assurance" },
+          { "label": "Bookkeeping", "href": "/services/bookkeeping" },
+          { "label": "Budgeting", "href": "/services/budgeting" },
+          { "label": "Business Planning", "href": "/services/business-planning" },
+          { "label": "Financial Planning", "href": "/services/financial-planning" },
+          { "label": "Financial Projections", "href": "/services/financial-projections" },
+          { "label": "Incorporation", "href": "/services/incorporation" },
+          { "label": "Investment", "href": "/services/investment" },
+          { "label": "Payroll", "href": "/services/payroll" },
+          { "label": "Strategic Planning", "href": "/services/strategic-planning" },
+          { "label": "Tax Filing", "href": "/services/tax-filing" }
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Get in touch",
+      "items": [
+        { "label": "Need support?", "value": "jamalkhanca001@gmail.com", "href": "mailto:jamalkhanca001@gmail.com" },
+        { "label": "Customer care?", "value": "+92 309 5004300", "href": "tel:+923095004300" }
+      ]
+    },
+    "newsletter": {
+      "show": true,
+      "title": "Subscribe to newsletter",
+      "text": "Enter your email and we contact you!",
+      "placeholder": "Enter your email"
+    },
+    "copyright": {
+      "year": "2026",
+      "brand": "JAK Global"
+    },
+    "bottomLinks": [
+      { "label": "Privacy policy", "href": "#" },
+      { "label": "Terms and conditions", "href": "#" },
+      { "label": "Copyright", "href": "#" }
+    ]
+  }
+}

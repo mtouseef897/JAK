@@ -1,0 +1,69 @@
+{
+  "seo": {
+    "title": "Investment Advisory",
+    "description": "Expert investment guidance aligned with your risk profile and financial objectives"
+  },
+  "banner": {
+    "label": "Investment Advisory",
+    "heading": "Expert Investment Guidance"
+  },
+  "intro": {
+    "heading": "Investment Advisory",
+    "paragraphs": [
+      "Expert investment guidance aligned with your risk profile and financial objectives",
+      "At JAK, we bring expertise, attention to detail, and a client-first approach to every engagement. Our team is committed to delivering solutions that go beyond compliance to drive real business value.",
+      "Whether you're just starting out or looking to optimize existing processes, we work closely with you to understand your unique challenges and deliver tailored solutions."
+    ]
+  },
+  "benefits": {
+    "heading": "Why Choose Our Services?",
+    "items": [
+      "Professional expertise with hands-on experience",
+      "Customized solutions tailored to your specific needs",
+      "Timely delivery and responsive communication",
+      "Complete transparency and detailed reporting",
+      "Strategic advisory beyond basic compliance",
+      "Proactive recommendations for improvement"
+    ]
+  },
+  "primaryButton": {
+    "label": "Get a Free Quote",
+    "href": "/contact"
+  },
+  "sidebar": {
+    "relatedTitle": "Other Services",
+    "related": [
+      {
+        "label": "Tax Filing & Compliance",
+        "href": "/services/tax-filing"
+      },
+      {
+        "label": "Bookkeeping & Accounting",
+        "href": "/services/bookkeeping"
+      },
+      {
+        "label": "Financial Planning & Advisory",
+        "href": "/services/financial-planning"
+      },
+      {
+        "label": "Audit & Assurance",
+        "href": "/services/audit"
+      }
+    ],
+    "boxTitle": "Get in Touch",
+    "boxText": "Have questions about this service? Let's discuss how we can help your business.",
+    "boxButton": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "checklist": []
+  },
+  "cta": {
+    "heading": "Ready to Get Started?",
+    "text": "Let's discuss how we can support your business goals and requirements.",
+    "button": {
+      "label": "Schedule a Consultation",
+      "href": "/contact"
+    }
+  }
+}

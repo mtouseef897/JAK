@@ -1,0 +1,112 @@
+{
+  "seo": {
+    "title": "Tax & Compliance Hub",
+    "description": "Expert tax advisory and compliance for Pakistan, the US, the UK and the UAE."
+  },
+  "banner": {
+    "label": "Tax & Compliance Hub",
+    "heading": "Expert Tax Advisory Across Four Major Jurisdictions"
+  },
+  "servicesHeading": "Our Services",
+  "noteTitle": "Expert Knowledge",
+  "jurisdictions": [
+    {
+      "tabLabel": "Pakistan Taxation",
+      "name": "Pakistan",
+      "heading": "Pakistan Taxation - Complete Compliance Solutions",
+      "subheading": "From FBR filing to corporate tax — we handle it all",
+      "description": "JAK provides comprehensive Pakistan taxation services for individuals, SMEs, and corporations. We are fully versed in FBR (Federal Board of Revenue) regulations, provincial tax requirements, and annual return filing processes.",
+      "services": [
+        "FBR NTN/GST Registration",
+        "Tax Return Filing",
+        "Sole Proprietorship Registration",
+        "Private Limited Company Registration",
+        "SMC Company Registration",
+        "AOP Firm Registration",
+        "LLP Registration",
+        "Chamber Registration",
+        "Import Export License",
+        "7E Certificate",
+        "DNFBP Registration",
+        "Trademark Registration",
+        "Bookkeeping"
+      ],
+      "note": "Jamal's expertise includes deep knowledge of the Income Tax Ordinance 2001 and Sales Tax Act 1990.",
+      "button": {
+        "label": "Get Pakistan Tax Help",
+        "href": "/contact"
+      }
+    },
+    {
+      "tabLabel": "US Taxation",
+      "name": "United States",
+      "heading": "US Taxation - Comprehensive Tax Planning & Compliance",
+      "subheading": "IRS compliance for expats, freelancers & businesses",
+      "description": "Whether you are a Pakistani expat, freelancer earning US income, or running a US-based business, we ensure complete IRS compliance and optimal tax efficiency. From 1040 forms to business returns, we handle all US taxation requirements.",
+      "services": [
+        "Individual 1040 tax return filing for US residents and expats",
+        "Self-employment and freelance income tax planning",
+        "US business formation and corporate tax returns (1120-S, C-Corp)",
+        "Foreign Earned Income Exclusion (FEIE) optimization",
+        "FATCA compliance and FBAR reporting",
+        "IRS correspondence and audit support",
+        "International tax treaty optimization"
+      ],
+      "note": "Jamal's expertise includes FATCA compliance, Foreign Earned Income Exclusion (FEIE), and international tax treaties.",
+      "button": {
+        "label": "Get United States Tax Help",
+        "href": "/contact"
+      }
+    },
+    {
+      "tabLabel": "UK Taxation",
+      "name": "United Kingdom",
+      "heading": "UK Taxation - HMRC Compliance Made Simple",
+      "subheading": "Self Assessment, VAT, Corporation Tax & more",
+      "description": "From self-employed individuals to limited companies, we provide complete UK tax compliance services in line with HMRC requirements. Whether you are a UK resident, non-domicile, or a Pakistani professional with UK income, we ensure you remain compliant and tax-efficient.",
+      "services": [
+        "Self Assessment tax return filing",
+        "Corporation Tax (CT600) filing for UK Ltd companies",
+        "VAT registration and quarterly VAT returns",
+        "PAYE payroll setup and compliance",
+        "Capital Gains Tax (CGT) calculation and reporting",
+        "Making Tax Digital (MTD) compliance",
+        "HMRC correspondence and dispute support"
+      ],
+      "note": "Jamal specializes in UK Self Assessment, Limited Company taxation, and non-resident tax optimization.",
+      "button": {
+        "label": "Get United Kingdom Tax Help",
+        "href": "/contact"
+      }
+    },
+    {
+      "tabLabel": "UAE Taxation",
+      "name": "UAE",
+      "heading": "UAE Taxation - VAT, Corporate Tax & Free Zone Compliance",
+      "subheading": "Stay compliant in the UAE's evolving tax environment",
+      "description": "The UAE introduced Corporate Tax in 2023 and has a well-established VAT framework. JAK helps businesses operating in the UAE navigate these obligations efficiently — whether you are on the mainland or in a Free Zone.",
+      "services": [
+        "UAE Corporate Tax registration and filing (9% CT regime)",
+        "VAT registration with the Federal Tax Authority (FTA)",
+        "Quarterly VAT return filing and reconciliation",
+        "Free Zone entity compliance (DMCC, JAFZA, etc.)",
+        "Economic Substance Regulations (ESR) compliance",
+        "Transfer pricing documentation",
+        "FTA audit support and voluntary disclosure"
+      ],
+      "note": "Jamal's expertise includes UAE Corporate Tax (9% CT regime), FTA VAT compliance, and Free Zone regulations.",
+      "button": {
+        "label": "Get UAE Tax Help",
+        "href": "/contact"
+      }
+    }
+  ],
+  "cta": {
+    "heading": "Not Sure Where to Start?",
+    "text": "Tell us your situation and jurisdiction — we'll guide you to the right solution with expert, personalized advice.",
+    "button": {
+      "label": "Book a Free 30-Min Consultation",
+      "href": "/contact"
+    }
+  }
+}

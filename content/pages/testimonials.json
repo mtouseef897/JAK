@@ -1,0 +1,95 @@
+{
+  "seo": {
+    "title": "Testimonials",
+    "description": "Real stories from JAK clients across Pakistan, the US, the UK and the UAE."
+  },
+  "banner": {
+    "label": "What Our Clients Say",
+    "heading": "Real stories from clients across Pakistan, US, UK & UAE"
+  },
+  "intro": {
+    "badge": "Client Success Stories",
+    "heading": "Trusted by Clients Worldwide",
+    "text": "Don't just take our word for it. See what our clients across Pakistan, US, UK, and UAE have to say about working with JAK."
+  },
+  "testimonials": [
+    {
+      "quote": "JAK handled my UK Self Assessment flawlessly. Jamal explained everything clearly — no jargon, just results.",
+      "name": "Sarah Mitchell",
+      "role": "Self-Employed",
+      "country": "UK",
+      "rating": 5,
+      "photo": ""
+    },
+    {
+      "quote": "I was confused about US taxes as a Pakistani freelancer. Jamal resolved it all in one consultation. Highly professional!",
+      "name": "Ahmed Malik",
+      "role": "Freelancer",
+      "country": "USA",
+      "rating": 5,
+      "photo": ""
+    },
+    {
+      "quote": "Our FBR filing is always on time and accurate since we partnered with JAK. Highly recommended for Pakistani businesses.",
+      "name": "Fatima Hussain",
+      "role": "CEO",
+      "country": "Pakistan",
+      "rating": 5,
+      "photo": ""
+    },
+    {
+      "quote": "The UAE VAT filing support from JAK saved us from a major penalty. Professional, responsive, and worth every dirham.",
+      "name": "Hassan Al-Mansouri",
+      "role": "Director",
+      "country": "UAE",
+      "rating": 5,
+      "photo": ""
+    },
+    {
+      "quote": "Jamal's financial planning advice helped us cut costs by 20% in the first quarter. A game-changer for our SME.",
+      "name": "Robert Thompson",
+      "role": "CFO",
+      "country": "UK",
+      "rating": 5,
+      "photo": ""
+    },
+    {
+      "quote": "Exceptional bookkeeping service. Our accounts are always clean and ready for audit. Couldn't ask for better support!",
+      "name": "Aisha Khan",
+      "role": "Business Owner",
+      "country": "Pakistan",
+      "rating": 5,
+      "photo": ""
+    }
+  ],
+  "stats": {
+    "heading": "Why Clients Choose JAK",
+    "text": "Our commitment to clarity, accuracy, and client success sets us apart.",
+    "items": [
+      {
+        "value": "50+",
+        "label": "Satisfied Clients"
+      },
+      {
+        "value": "98%",
+        "label": "Client Retention Rate"
+      },
+      {
+        "value": "4/5",
+        "label": "Average Rating"
+      },
+      {
+        "value": "24/7",
+        "label": "Support Available"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Join Our Satisfied Clients?",
+    "text": "Experience the clarity and expertise that our clients across the globe trust. Let's work together to achieve your financial goals.",
+    "button": {
+      "label": "Get Started Today",
+      "href": "/contact"
+    }
+  }
+}

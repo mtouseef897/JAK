@@ -1,0 +1,75 @@
+{
+  "seo": {
+    "title": "Tax Filing & Compliance",
+    "description": "Tax compliance is not just about meeting deadlines — it's about strategic planning to minimize your tax liability while staying fully compliant. JAK provides comprehensive tax filing services for individuals and businesses across Pakistan, the United States, the United Kingdom, and the UAE."
+  },
+  "banner": {
+    "label": "Tax Filing & Compliance",
+    "heading": "Expert Tax Guidance Across Multiple Jurisdictions"
+  },
+  "intro": {
+    "heading": "Tax Filing & Compliance Services",
+    "paragraphs": [
+      "Tax compliance is not just about meeting deadlines — it's about strategic planning to minimize your tax liability while staying fully compliant. JAK provides comprehensive tax filing services for individuals and businesses across Pakistan, the United States, the United Kingdom, and the UAE.",
+      "Whether you're a salaried professional, freelancer, business owner, or corporate entity, we handle all aspects of tax filing with precision and expertise. Our team stays current with the latest tax laws and regulations in each jurisdiction, ensuring your filings are accurate and optimized.",
+      "We don't just file your taxes — we work proactively to identify opportunities to reduce your tax burden, ensure you're not missing any deductions or credits, and represent you during any audits or disputes with tax authorities.",
+      "Our transparent approach means you understand exactly what we're filing, why we're filing it, and what the implications are for your financial situation."
+    ]
+  },
+  "benefits": {
+    "heading": "Why Choose Our Tax Filing Services?",
+    "items": [
+      "Accurate filing across Pakistan, US, UK, and UAE jurisdictions",
+      "Timely submissions meeting all regulatory deadlines",
+      "Proactive tax planning to minimize tax liability",
+      "Complete documentation and audit trail for compliance",
+      "Expert representation during tax assessments and disputes",
+      "Ongoing advisory to keep you informed of regulatory changes"
+    ]
+  },
+  "primaryButton": {
+    "label": "Get a Free Tax Consultation",
+    "href": "/contact"
+  },
+  "sidebar": {
+    "relatedTitle": "Other Services",
+    "related": [
+      {
+        "label": "Bookkeeping & Accounting",
+        "href": "/services/bookkeeping"
+      },
+      {
+        "label": "Audit & Assurance",
+        "href": "/services/audit"
+      },
+      {
+        "label": "Financial Planning & Advisory",
+        "href": "/services/financial-planning"
+      },
+      {
+        "label": "Budgeting & Forecasting",
+        "href": "/services/budgeting"
+      }
+    ],
+    "boxTitle": "Jurisdictions Covered",
+    "boxText": "",
+    "boxButton": {
+      "label": "",
+      "href": ""
+    },
+    "checklist": [
+      "Pakistan (FBR)",
+      "United States (IRS)",
+      "United Kingdom (HMRC)",
+      "UAE (FTA)"
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Get Your Taxes Handled Professionally?",
+    "text": "Let's ensure your tax filing is accurate, compliant, and optimized. Get in touch for a consultation.",
+    "button": {
+      "label": "Schedule Your Consultation",
+      "href": "/contact"
+    }
+  }
+}

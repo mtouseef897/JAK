@@ -2,25 +2,9 @@ import React from "react";
 
 import {
   headerCta,
-  logoImages,
+  headerLogo,
   navigationItems,
 } from "@/modules/components/layout/header/headerData";
-
-const HeaderLogo = () => {
-  return (
-    <a className="navbar-brand" href="/">
-      {logoImages.map((image) => (
-        <img
-          key={image.className}
-          src={image.src}
-          data-at2x={image.retinaSrc}
-          alt=""
-          className={image.className}
-        />
-      ))}
-    </a>
-  );
-};
 
 const DropdownMenuItem = ({ item }) => {
   return (
@@ -72,11 +56,10 @@ const HeaderNavbar = () => {
     <nav className="navbar navbar-expand-lg header-light bg-white responsive-sticky">
       <div className="container-fluid">
         <div className="col-auto col-lg-2 me-lg-0 me-auto">
-          {/* <HeaderLogo /> */}
-          <a href="/" className="jak-header-logo" aria-label="JAK home">
+                    <a href="/" className="jak-header-logo" aria-label="JAK home">
             <img
-              src="/images/jak-logo-400.webp"
-              alt="JAK Logo"
+              src={headerLogo.src}
+              alt={headerLogo.alt}
               width="400"
               height="300"
               fetchPriority="high"
@@ -111,9 +94,7 @@ const HeaderNavbar = () => {
               <a
                 href={headerCta.href}
                 className="btn btn-small btn-rounded btn-base-color btn-box-shadow"
-                style={{
-                    backgroundColor:"#E87722"
-                }}
+                style={{ backgroundColor: "#E87722" }}
               >
                 {headerCta.label}
               </a>

@@ -1,0 +1,67 @@
+{
+  "seo": {
+    "title": "Contact Us",
+    "description": "Get in touch with JAK by email, WhatsApp or the contact form. We respond within 24 hours."
+  },
+  "banner": {
+    "label": "Contact us",
+    "heading": "Clients relationships"
+  },
+  "intro": {
+    "badge": "How can help you?",
+    "heading": "Get in touch!",
+    "text": "We respond within 24 hours — reach us by email, WhatsApp, or the form below"
+  },
+  "infoColumns": {
+    "location": {
+      "title": "Office location",
+      "lines": [
+        "100% Remote — Based in Pakistan, serving PK | US | UK | UAE",
+        "Monday – Saturday: 9:00 AM – 7:00 PM (PKT / GMT+5)"
+      ]
+    },
+    "email": {
+      "title": "Send a message",
+      "address": "jamalkhanca001@gmail.com",
+      "note": ""
+    },
+    "phone": {
+      "title": "Call us directly",
+      "number": "+92-309-5004300",
+      "dialNumber": "+923095004300",
+      "note": "Respond within 24 hours (usually same day)"
+    }
+  },
+  "banner2": {
+    "text": "Let's make something great work together.",
+    "linkLabel": "Got a project in mind?",
+    "linkHref": "#contact-form"
+  },
+  "form": {
+    "heading": "How we can help you?",
+    "fields": {
+      "fullName": "Full Name*",
+      "email": "Email Address*",
+      "phone": "WhatsApp / Phone Number",
+      "message": "Your Message*"
+    },
+    "countryPlaceholder": "Your Country",
+    "countries": ["Pakistan", "USA", "UK", "UAE", "Other"],
+    "servicePlaceholder": "Service Required",
+    "services": ["Tax Filing", "Bookkeeping", "Financial Planning", "Audit", "Payroll", "Business Incorporation", "Investment Advisory", "Budgeting", "Other"],
+    "jurisdictionPlaceholder": "Jurisdiction",
+    "jurisdictions": ["Pakistan", "US", "UK", "UAE", "Multiple"],
+    "sourcePlaceholder": "How did you hear about us?",
+    "sources": ["Google", "YouTube", "LinkedIn", "Facebook", "Referral", "Other"],
+    "privacyNote": "We are committed to protecting your privacy. We will never collect information about you without your explicit consent.",
+    "submitLabel": "Send Message",
+    "sendingLabel": "Sending...",
+    "successTitle": "Thank You!",
+    "successMessage": "Success! We'll get back to you within 24 hours.",
+    "errorMessage": "Error sending message. Please try again.",
+    "networkErrorMessage": "Network error. Please check your connection and try again.",
+    "missingNameMessage": "Please enter your full name",
+    "missingEmailMessage": "Please enter your email address",
+    "missingMessageMessage": "Please enter your message"
+  }
+}
