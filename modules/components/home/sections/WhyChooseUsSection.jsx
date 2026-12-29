@@ -1,12 +1,9 @@
 import React from "react";
-import { carouselItems } from "@/modules/components/home/homeData";
+import content from "@/content/pages/home.json";
+
+const { whyChooseUs } = content;
 
 const WhyChooseUsSection = () => {
-  // const carouselItems = [
-  //   ...serviceCarouselItems,
-  //   ...serviceCarouselItems,
-  //   serviceCarouselItems[1],
-  // ];
 
   return (
     <section className="bg-very-light-gray overflow-hidden">
@@ -17,7 +14,7 @@ const WhyChooseUsSection = () => {
             data-anime='{ "translateX": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'
           >
             <h4 className="text-dark-gray fw-700 mb-0 ls-minus-1px">
-              Why Clients Choose JAK
+              {whyChooseUs.heading}
             </h4>
           </div>
           <div
@@ -25,8 +22,7 @@ const WhyChooseUsSection = () => {
             data-anime='{ "translateX": [-50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'
           >
             <p className="w-90 xl-w-100 md-w-80 sm-w-100 md-mx-auto">
-              We bring certified expertise, global reach, and a personalised
-              approach to every engagement.
+              {whyChooseUs.text}
             </p>
           </div>
           <div
@@ -52,33 +48,33 @@ const WhyChooseUsSection = () => {
                 data-slider-options='{ "slidesPerView": 1, "spaceBetween": 28, "loop": true, "autoplay": { "delay": 2000, "disableOnInteraction": false }, "pagination": { "el": ".slider-four-slide-pagination-1", "clickable": true }, "navigation": { "nextEl": ".slider-one-slide-next-1", "prevEl": ".slider-one-slide-prev-1" }, "keyboard": { "enabled": true, "onlyInViewport": true }, "breakpoints": { "1200": { "slidesPerView": 5 }, "992": { "slidesPerView": 4 }, "768": { "slidesPerView": 3 }, "576": { "slidesPerView": 2 } }, "effect": "slide" }'
               >
                 <div className="swiper-wrapper">
-                  {carouselItems.map((item, index) => (
+                  {whyChooseUs.cards.map((item, index) => (
                     <div
                       key={`${item.title}-${index}`}
                       className="swiper-slide"
                     >
                       <div className="interactive-banner-style-08">
                         <figure className="m-0 hover-box overflow-hidden position-relative border-radius-6px">
-                          <a href="/services">
+                          <a href={whyChooseUs.linkHref}>
                             <img src={item.image} alt={item.title} width="600" height="690" loading="lazy" decoding="async" />
                           </a>
                           <figcaption
-                            className={`d-flex flex-column align-items-start justify-content-center position-absolute left-0px top-0px w-100 h-100 z-index-1 ${item.contentPaddingClassName}`}
+                            className={`d-flex flex-column align-items-start justify-content-center position-absolute left-0px top-0px w-100 h-100 z-index-1 p-12 xl-p-10`}
                           >
-                            <a href="/services">
-                              <i className={item.iconClassName} />
+                            <a href={whyChooseUs.linkHref}>
+                              <i className={`${item.icon} icon-extra-large text-white mb-20px`} />
                             </a>
                             <div className="mt-auto d-flex w-100 align-items-center">
                               <div className="col last-paragraph-no-margin">
                                 <a
-                                  href="/services"
+                                  href={whyChooseUs.linkHref}
                                   className="text-white fs-24 lh-28 w-90 xl-w-75 d-block"
                                 >
                                   {item.title}
                                 </a>
                               </div>
                               <a
-                                href="/services"
+                                href={whyChooseUs.linkHref}
                                 className="circle-box bg-yellow w-50px h-50px rounded-circle ms-auto position-relative rounded-box"
                               >
                                 <i className="bi bi-arrow-right-short absolute-middle-center icon-very-medium lh-0px text-dark-gray" />

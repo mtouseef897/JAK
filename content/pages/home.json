@@ -1,0 +1,203 @@
+{
+  "seo": {
+    "title": "",
+    "description": "Trusted accounting, tax and financial experts for Pakistan, USA, KSA, UK & UAE. 100% remote."
+  },
+  "hero": {
+    "backgroundImage": "/images/demo-accounting-bg.webp",
+    "mobileBackgroundImage": "/images/demo-accounting-bg-mobile.webp",
+    "heading": "Trusted Accounting, Tax & Financial Experts for Pakistan, USA, KSA, UK & UAE",
+    "text": "JAK delivers end-to-end accounting, tax compliance, audit, and financial advisory — 100% remote, serving clients across four jurisdictions.",
+    "buttons": [
+      {
+        "label": "Explore services",
+        "href": "/services"
+      },
+      {
+        "label": "Book a Free Consultation",
+        "href": "/contact"
+      }
+    ]
+  },
+  "stats": [
+    {
+      "value": "10",
+      "suffix": "+",
+      "label": "Years of Experience"
+    },
+    {
+      "value": "20",
+      "suffix": "+",
+      "label": "Clients Served"
+    },
+    {
+      "value": "5",
+      "suffix": "",
+      "label": "Jurisdictions: PK | USA | KSA | UK | UAE"
+    },
+    {
+      "value": "100",
+      "suffix": "%",
+      "label": "Remote Service — Available Worldwide"
+    }
+  ],
+  "whyChooseUs": {
+    "heading": "Why Clients Choose JAK",
+    "text": "We bring certified expertise, global reach, and a personalised approach to every engagement.",
+    "linkHref": "/services",
+    "cards": [
+      {
+        "title": "Certified & Qualified",
+        "image": "/images/demo-accounting-img-01.webp",
+        "icon": "line-icon-Management"
+      },
+      {
+        "title": "Multi-Jurisdiction Expertise",
+        "image": "/images/demo-accounting-img-02.webp",
+        "icon": "line-icon-Globe"
+      },
+      {
+        "title": "100% Remote & Flexible",
+        "image": "/images/demo-accounting-img-03.webp",
+        "icon": "line-icon-Computer"
+      },
+      {
+        "title": "Transparent & Trustworthy",
+        "image": "/images/demo-accounting-img-04.webp",
+        "icon": "line-icon-Handshake"
+      },
+      {
+        "title": "100% Remote & Flexible",
+        "image": "/images/demo-accounting-img-01.webp",
+        "icon": "line-icon-Computer"
+      },
+      {
+        "title": "Transparent & Trustworthy",
+        "image": "/images/demo-accounting-img-02.webp",
+        "icon": "line-icon-Handshake"
+      }
+    ]
+  },
+  "founder": {
+    "badge": "Trust",
+    "label": "Meet the Founder",
+    "photo": "/images/jak-profile.webp",
+    "name": "Jamal Ahmad Khan",
+    "subtitle": "10+ Years of Accounting & Financial Expertise",
+    "text": "I founded JAK with one mission: to bring clarity to your finances. With over a decade of hands-on experience across Pakistan, US, UK, UAE and KSA accounting frameworks, I help individuals and businesses make confident, well-informed financial decisions —all delivered 100% remotely with the precision and care you deserve.",
+    "button": {
+      "label": "Read Full Story",
+      "href": "/about-us"
+    }
+  },
+  "serviceTabs": {
+    "buttonLabel": "Learn more",
+    "tabs": [
+      {
+        "tabLabel": "Accounting & Bookkeeping",
+        "image": "/images/demo-accounting-img-06.webp",
+        "counter": 85,
+        "counterLabel": "Project completed",
+        "title": "Accounting & Bookkeeping",
+        "text": "Organised, accurate, and timely bookkeeping using leading software. Monthly reconciliation, financial statements, and reporting tailored for your business.",
+        "buttonHref": "/services/bookkeeping"
+      },
+      {
+        "tabLabel": "Tax Compliance",
+        "image": "/images/demo-accounting-img-07.webp",
+        "counter": 80,
+        "counterLabel": "Project completed",
+        "title": "Tax Compliance",
+        "text": "Expert tax filing and compliance for Pakistan, US, UK & UAE. We handle individual and corporate tax returns, ensuring full regulatory compliance on time.",
+        "buttonHref": "/services/tax-filing"
+      },
+      {
+        "tabLabel": "Audit & Assurance",
+        "image": "/images/demo-accounting-img-08.webp",
+        "counter": 85,
+        "counterLabel": "Project completed",
+        "title": "Audit & Assurance",
+        "text": "Independent and thorough audit services to validate your financial statements and satisfy regulatory requirements — with integrity at every step.",
+        "buttonHref": "/services/audit"
+      },
+      {
+        "tabLabel": "Financial Advisory",
+        "image": "/images/demo-accounting-img-09.webp",
+        "counter": 80,
+        "counterLabel": "Project completed",
+        "title": "Financial Advisory",
+        "text": "Strategic financial planning, investment guidance, and forecasting — designed to help you grow your wealth and business with confidence.",
+        "buttonHref": "/services/financial-planning"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Simple. Transparent. Effective.",
+    "steps": [
+      {
+        "title": "Initial Consultation",
+        "text": "Tell us about your business, goals, and jurisdiction. We listen, assess, and understand your unique situation."
+      },
+      {
+        "title": "Customised Plan",
+        "text": "We design a tailored accounting or financial strategy that fits your needs, budget, and compliance requirements."
+      },
+      {
+        "title": "Execution & Delivery",
+        "text": "We handle everything remotely —filings, reports, advisory —and deliver on time, every time."
+      }
+    ],
+    "image": "/images/demo-corporate-10.webp",
+    "footerBadge": "hurray",
+    "footerText": "Let's make something great work together.",
+    "footerLink": {
+      "label": "Got a project in mind?",
+      "href": "/contact"
+    }
+  },
+  "ctaStrip": {
+    "text": "Save your precious time and effort spent for finding a solution.",
+    "link": {
+      "label": "Contact us now",
+      "href": "/contact"
+    }
+  },
+  "video": {
+    "backgroundImage": "/images/demo-corporate-video-img.webp",
+    "heading": "Learn From Our Experts — Free on YouTube",
+    "text": "Jamal Ahmad Khan regularly shares expert insights on accounting, taxation, and financial planning across Pakistan, US, UK & UAE. Subscribe to stay informed.",
+    "videoUrl": "https://www.youtube.com/watch?v=WGzIMrZyZ7E",
+    "channelLink": {
+      "label": "Visit Our YouTube Channel",
+      "href": "https://www.youtube.com/@Mr.JAK_CA"
+    }
+  },
+  "articles": {
+    "show": true,
+    "heading": "Attractive accounting articles updated daily basis",
+    "posts": [
+      {
+        "title": "Top Tax Saving Strategies for Pakistani SMEs in 2026",
+        "text": "Lorem ipsum simply dummy printing setting industry...",
+        "image": "/images/blog-01.webp",
+        "href": "/blog"
+      },
+      {
+        "title": "US Tax Filing for Non-Residents: What You Must Know",
+        "text": "Lorem ipsum simply dummy printing setting industry...",
+        "image": "/images/blog-02.webp",
+        "href": "/blog"
+      },
+      {
+        "title": "Why Every Business Needs a Certified Bookkeeper",
+        "text": "Lorem ipsum simply dummy printing setting industry...",
+        "image": "/images/blog-03.webp",
+        "href": "/blog"
+      }
+    ],
+    "button": {
+      "label": "View All Articles",
+      "href": "/blog"
+    }
+  }
+}

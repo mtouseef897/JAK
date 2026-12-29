@@ -45,7 +45,7 @@ img {
 
 /* ---------- Home hero ---------- */
 .jak-hero {
-  background-image: url("/images/demo-accounting-bg.webp");
+  background-image: var(--jak-hero-bg, url("/images/demo-accounting-bg.webp"));
 }
 
 .jak-hero-actions {
@@ -90,7 +90,10 @@ img {
   }
 
   .jak-hero {
-    background-image: url("/images/demo-accounting-bg-mobile.webp");
+    background-image: var(
+      --jak-hero-bg-mobile,
+      url("/images/demo-accounting-bg-mobile.webp")
+    );
     background-position: 65% center;
   }
 
@@ -242,7 +245,7 @@ img {
   }
 
   /* Keep the WhatsApp button clear of the scroll-to-top control */
-  a[aria-label="Chat with us on WhatsApp"] {
+  .jak-whatsapp {
     right: 14px !important;
     bottom: 14px !important;
   }

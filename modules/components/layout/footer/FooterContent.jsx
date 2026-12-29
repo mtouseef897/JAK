@@ -13,7 +13,7 @@ const FooterBrand = () => {
       <a href={footerBrand.href} className="footer-logo mb-15px d-inline-block">
         <img
           src={footerBrand.logoSrc}
-          alt="JAK Logo"
+          alt=""
           width="400"
           height="300"
           loading="lazy"
@@ -80,6 +80,8 @@ const FooterContactBlock = () => {
 };
 
 const FooterNewsletterBlock = () => {
+  if (!footerNewsletter.show) return null;
+
   return (
     <div className="site-footer__card site-footer__newsletter-card">
       <span className="site-footer__section-title d-block text-white mb-5px">

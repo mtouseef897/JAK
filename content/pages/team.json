@@ -1,0 +1,83 @@
+{
+  "seo": {
+    "title": "Our Team",
+    "description": "Meet Jamal Ahmad Khan and the JAK team of qualified accounting and tax professionals."
+  },
+  "banner": {
+    "label": "Meet Our Team",
+    "heading": "Qualified Professionals Dedicated to Your Financial Success"
+  },
+  "founder": {
+    "badge": "Founder",
+    "name": "Jamal Ahmad Khan",
+    "designation": "Founder & Principal Advisor",
+    "credentials": "CA | Certified Intuit Bookkeeper",
+    "experience": "10+ Years",
+    "expertise": "Pakistan, US, UK & UAE Taxation | Audit | Financial Advisory",
+    "photo": "/images/jak-profile.webp",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "icon": "bi-linkedin",
+        "url": "https://www.linkedin.com/in/jamal-ahmad-khan-3b3b30289"
+      },
+      {
+        "label": "YouTube",
+        "icon": "bi-youtube",
+        "url": "https://youtu.be/WGzIMrZyZ7E?si=LIQ-benVHf3FyrTh"
+      },
+      {
+        "label": "Facebook",
+        "icon": "bi-facebook",
+        "url": "https://www.facebook.com/share/18WzykTc7V/"
+      },
+      {
+        "label": "WhatsApp",
+        "icon": "bi-whatsapp",
+        "url": "https://wa.me/923095004300"
+      },
+      {
+        "label": "Email",
+        "icon": "bi-envelope",
+        "url": "mailto:jamalkhanca001@gmail.com"
+      }
+    ]
+  },
+  "growing": {
+    "show": true,
+    "heading": "Growing Our Team",
+    "text": "JAK is expanding! We're actively looking for talented professionals to join our team. If you're passionate about accounting, taxation, and financial advisory, we'd love to hear from you."
+  },
+  "members": {
+    "heading": "Team Members",
+    "text": "As we grow, more talented professionals will join our team to serve you better.",
+    "people": [
+      {
+        "name": "Coming Soon",
+        "role": "",
+        "text": "We're recruiting talented professionals to expand our team.",
+        "photo": ""
+      },
+      {
+        "name": "Coming Soon",
+        "role": "",
+        "text": "We're recruiting talented professionals to expand our team.",
+        "photo": ""
+      },
+      {
+        "name": "Coming Soon",
+        "role": "",
+        "text": "We're recruiting talented professionals to expand our team.",
+        "photo": ""
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Interested in Joining JAK?",
+    "text": "If you're a qualified accounting professional passionate about delivering exceptional financial services, we'd love to hear from you!",
+    "button": {
+      "label": "Send Your CV",
+      "href": "mailto:jamalkhanca001@gmail.com"
+    }
+  }
+}

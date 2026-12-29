@@ -1,0 +1,70 @@
+{
+  "seo": {
+    "title": "About Us",
+    "description": "JAK was founded by Jamal Ahmad Khan, a Chartered Accountant with 10+ years of experience across Pakistan, the US, the UK and the UAE."
+  },
+  "banner": {
+    "label": "About JAK",
+    "heading": "The Power of Being Clear"
+  },
+  "story": {
+    "image": "/images/jak-profile.webp",
+    "imageAlt": "About JAK",
+    "badge": "Our Story",
+    "heading": "Built on Expertise. Driven by Clarity.",
+    "paragraphs": [
+      "JAK was founded by Jamal Ahmad Khan — a Chartered Accountant with over 10 years of experience across Pakistan, the United States, the United Kingdom, and the UAE. What began as a passion for financial precision has grown into a trusted advisory practice serving individuals, SMEs, and corporations remotely from Pakistan.",
+      "Our philosophy is simple: the power of being clear. We believe every client deserves straightforward, honest, and expert financial guidance — without jargon, without surprises, and without compromise."
+    ],
+    "highlights": ["Chartered Accountant (CA)", "Certified Intuit Bookkeeper"],
+    "button": { "label": "Get in Touch", "href": "/contact" }
+  },
+  "purpose": {
+    "badge": "Our Purpose",
+    "heading": "Mission & Vision",
+    "cards": [
+      {
+        "icon": "bi-compass-fill",
+        "title": "Our Mission",
+        "text": "To provide reliable, transparent, and expert accounting and financial advisory services that empower clients to make confident decisions — regardless of where they are in the world."
+      },
+      {
+        "icon": "bi-eye-fill",
+        "title": "Our Vision",
+        "text": "To be the most trusted remote accounting and financial firm for Pakistani, US, UK, and UAE clients — known for integrity, clarity, and measurable results."
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "badge": "Why Choose Us",
+    "heading": "What Sets JAK Apart",
+    "cards": [
+      { "icon": "bi-award", "title": "Qualified & Certified", "text": "CA, Certified Intuit Bookkeeper with proven expertise" },
+      { "icon": "bi-globe", "title": "Multi-Jurisdiction Expert", "text": "Deep expertise in Pakistan, US, UK & UAE accounting frameworks" },
+      { "icon": "bi-laptop", "title": "100% Remote & Accessible", "text": "Work with us from anywhere, anytime with secure digital tools" },
+      { "icon": "bi-heart", "title": "Client-First Approach", "text": "Dedicated attention and personalised solutions for every client" }
+    ]
+  },
+  "stats": [
+    { "value": "10+", "label": "Years of Experience" },
+    { "value": "50+", "label": "Clients Served" },
+    { "value": "4", "label": "Countries: PK | US | UK | UAE" },
+    { "value": "200+", "label": "Tax Returns Filed" }
+  ],
+  "faq": {
+    "badge": "FAQ",
+    "heading": "Frequently Asked Questions",
+    "items": [
+      { "question": "What jurisdictions do you cover?", "answer": "We specialise in Pakistan, US, UK, and UAE accounting and tax frameworks. Whether you are an individual or a corporate entity, we have deep expertise in your specific regulatory environment." },
+      { "question": "Are your services fully remote?", "answer": "Yes. JAK operates 100% remotely. We use secure digital tools to exchange documents, communicate, and deliver all services — no physical office visit is required." },
+      { "question": "What qualifications does Jamal Ahmad Khan hold?", "answer": "Jamal is a Chartered Accountant (CA) and is a Certified Intuit Bookkeeper with over 10 years of hands-on experience." },
+      { "question": "How do I get started?", "answer": "Simply fill out the contact form, send us an email at jamalkhanca001@gmail.com, or message us on WhatsApp at +92-309-5004300. We will respond within 24 hours." },
+      { "question": "Can you handle both personal and business accounts?", "answer": "Absolutely. We serve individuals, salaried persons, freelancers, SMEs, and large corporations with equal expertise and care." }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Work With Us?",
+    "text": "Let's clear up your financial picture. Get in touch with JAK today and experience transparent, expert guidance tailored to your needs.",
+    "button": { "label": "Get in Touch", "href": "/contact" }
+  }
+}
