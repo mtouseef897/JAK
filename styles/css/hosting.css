@@ -2,11 +2,10 @@
     Crafto - Hosting
 ====================================== */
 /* font */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
 /* variable */
 :root {      
-    --alt-font: 'Inter', sans-serif;
-    --primary-font: 'Inter', sans-serif;
+    --alt-font: var(--font-inter), 'Inter', sans-serif;
+    --primary-font: var(--font-inter), 'Inter', sans-serif;
     --base-color: #256FB4;
     --dark-gray: #181b31;
     --green: #0fc978;

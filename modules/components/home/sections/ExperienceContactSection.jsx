@@ -52,7 +52,7 @@ const ExperienceContactSection = () => {
           <div className="col-lg-5 offset-lg-1 col-md-11 contact-form-style-01 position-relative">
             <div className="position-absolute left-minus-25px md-left-minus-5px xs-left-0 top-100px md-top-0px">
               <img
-                src="images/demo-accounting-home-left-img.jpg"
+                src="/images/demo-accounting-home-left-img.jpg"
                 className="w-40px"
                 alt=""
               />

@@ -13,8 +13,12 @@ const FooterBrand = () => {
       <a href={footerBrand.href} className="footer-logo mb-15px d-inline-block">
         <img
           src={footerBrand.logoSrc}
-          data-at2x={footerBrand.retinaLogoSrc}
-          alt=""
+          alt="JAK Logo"
+          width="400"
+          height="300"
+          loading="lazy"
+          decoding="async"
+          className="jak-footer-logo"
         />
       </a>
       <p className="site-footer__brand-copy">{footerBrand.description}</p>

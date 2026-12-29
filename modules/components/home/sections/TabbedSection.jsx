@@ -15,7 +15,7 @@ const TabbedSection = () => {
                     data-anime='{ "effect": "slide", "color": "#005153", "direction":"lr", "easing": "easeOutQuad", "delay":50}'
                   >
                     <img
-                      src="/images/demo-accounting-img-06.jpg"
+                      src="/images/demo-accounting-img-06.webp"
                       alt=""
                       className="w-100 border-radius-6px"
                     />
@@ -68,7 +68,7 @@ const TabbedSection = () => {
                 <div className="row align-items-center justify-content-center g-lg-0">
                   <div className="col-md-6 sm-mb-30px position-relative overflow-hidden">
                     <img
-                      src="/images/demo-accounting-img-07.jpg"
+                      src="/images/demo-accounting-img-07.webp"
                       alt=""
                       className="w-100 border-radius-4px"
                     />
@@ -115,7 +115,7 @@ const TabbedSection = () => {
                 <div className="row align-items-center justify-content-center g-lg-0">
                   <div className="col-md-6 sm-mb-30px position-relative overflow-hidden">
                     <img
-                      src="/images/demo-accounting-img-08.jpg"
+                      src="/images/demo-accounting-img-08.webp"
                       alt=""
                       className="w-100 border-radius-4px"
                     />
@@ -162,7 +162,7 @@ const TabbedSection = () => {
                 <div className="row align-items-center justify-content-center g-lg-0">
                   <div className="col-md-6 sm-mb-30px position-relative overflow-hidden">
                     <img
-                      src="/images/demo-accounting-img-09.jpg"
+                      src="/images/demo-accounting-img-09.webp"
                       alt=""
                       className="w-100 border-radius-4px"
                     />

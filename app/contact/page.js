@@ -97,11 +97,7 @@ export default function ContactPage() {
     <>
       {/* start page title */}
       <section
-        className="top-space-margin page-title-big-typography cover-background magic-cursor round-cursor"
-        style={{
-          backgroundImage:
-            "url(https://craftohtml.themezaa.com/images/demo-accounting-contact-title-bg.jpg)",
-        }}
+        className="top-space-margin page-title-big-typography cover-background jak-page-title magic-cursor round-cursor"
       >
         <div className="container">
           <div className="row extra-very-small-screen align-items-center">

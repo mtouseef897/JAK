@@ -7,7 +7,7 @@ export default function TeamPage() {
     credentials: "CA | Certified Intuit Bookkeeper",
     experience: "10+ Years",
     expertise: "Pakistan, US, UK & UAE Taxation | Audit | Financial Advisory",
-    photo: "/images/jak-profile.jpeg",
+    photo: "/images/jak-profile.webp",
     socials: [
       {
         icon: "bi-linkedin",
@@ -41,11 +41,7 @@ export default function TeamPage() {
     <>
       {/* start page title */}
       <section
-        className="top-space-margin page-title-big-typography cover-background magic-cursor round-cursor"
-        style={{
-          backgroundImage:
-            "url(https://craftohtml.themezaa.com/images/demo-accounting-contact-title-bg.jpg)",
-        }}
+        className="top-space-margin page-title-big-typography cover-background jak-page-title magic-cursor round-cursor"
       >
         <div className="container">
           <div className="row extra-very-small-screen align-items-center">
